@@ -1,0 +1,70 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment & secrets (never commit)
+.env
+.env.local
+.env.*.local
+*.pem
+secrets/
+
+# Data caches (large — regenerate via scripts/download_data.py)
+data/raw/
+data/interim/
+data/processed/
+!data/sample/
+!data/sample/.gitkeep
+!data/sample/README.md
+
+# Results: keep figures + core CSV tables for portfolio demo; ignore logs & bulky extras
+results/logs/
+results/holdings/
+results/trades/
+results/tables/*.parquet
+!results/**/.gitkeep
+
+# Reports: keep md/pdf for GitHub demo; HTML is regenerated locally
+reports/strategy_report.html
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Misc large caches
+*.pkl
+*.pickle
+*.feather
+*.h5
+*.hdf5

@@ -1,0 +1,2 @@
+﻿cumulative_return,annualized_return,annualized_volatility,sharpe_ratio,max_drawdown,calmar_ratio,win_rate,monthly_win_rate,benchmark_cumulative_return,benchmark_annualized_return,excess_annualized_return,tracking_error,information_ratio,average_turnover,n_trading_days,risk_free_rate_assumption
+0.7576341401958309,0.07164180685471755,0.22001869717483294,0.3256169033570315,-0.35349571738535834,0.2026666896691658,0.5199610516066212,0.5294117647058824,0.20354866087276702,0.022991157184677258,0.04865064967004029,0.148416101710225,0.3277989996329929,0.5900990099009902,2054,0.0
